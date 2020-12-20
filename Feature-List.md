@@ -1,0 +1,21 @@
+###### Note: a `?` denotes a stretch goal or feature which is otherwise not critical to viability
+- Posts
+  - Rich text editor for new post form
+  - Can contain any combination of text or images
+  - Markdown?
+  - Code?
+  - XSS sanitaion library likely necessary
+  - Replies
+  - Tags
+- User interactivity
+  - "Like"/"Heart" posts
+  - Dislike?
+  - "Reblog" posts to one's own followers/profile
+  - User page containing all posts created and reblogged by that user
+- Home feed
+  - Only show posts from followed users
+  - Endless scroll rather than paginated?
+  - Suggested posts? (search hearts, # of single tag > some threshold)?
+- Search?
+  - Tags
+  - Content
