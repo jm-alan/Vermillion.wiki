@@ -10,12 +10,12 @@
 
 ## Posts
 
-| qualifier(default): | id | userId | body | hearts | reblogs | isReply | replyTo | isReblog  | reblogOf |
-|-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| datatype: | serial | int | text | int | int | bool | int | bool | int |
-| PK/FK(def: N/A): |PK | FK: Users(id) |  |  |  |  | FK: Posts(id) |  | FK: Posts(id) |
-| unique(def: false): | true |  |  |  |  |  |  |  |  |
-|null?(def: false):|||||||true||true
+| qualifier(default): | id | userId | title | body | hearts | reblogs | isReply | replyTo | isReblog  | reblogOf |
+|-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| datatype: | serial | int | varchar(100)| text | int | int | bool | int | bool | int |
+| PK/FK(def: N/A): |PK | FK: Users(id) |  |  |  |  |  | FK: Posts(id) |  | FK: Posts(id) |
+| unique(def: false): | true |  |  |  |  |  |  |  |  |  |
+|null?(def: false):||||||||true||true
 ***
 
 ## Hearts
@@ -23,4 +23,5 @@
 |-:|:-:|:-:|:-:|
 |datatype:|serial|int|int|
 |PK/FK(def: N/A):|PK|FK: Users(id)|FK: Posts(id)|
+|null?(def: false):||||
 ***
