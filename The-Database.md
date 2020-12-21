@@ -42,4 +42,4 @@
 |null?(def: false):||||
 ***
 
-![Schema](https://i.imgur.com/FaMneJ9.png =1000x)
+<img src='https://imgur.com/FaMneJ9' max-width='1000px'/>
