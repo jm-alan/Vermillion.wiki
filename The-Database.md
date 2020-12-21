@@ -42,4 +42,4 @@
 |null?(def: false):||||
 ***
 
-<img src='https://imgur.com/FaMneJ9.png' max-width='1000px'/>
+<img src='https://imgur.com/FaMneJ9.png' max-width='100%'/>
