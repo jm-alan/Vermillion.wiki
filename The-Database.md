@@ -42,4 +42,4 @@
 |null?(def: false):||||
 ***
 
-![Schema](https://i.imgur.com/eRhB72x.png)
+![Schema](https://i.imgur.com/FaMneJ9.png =1000x)
