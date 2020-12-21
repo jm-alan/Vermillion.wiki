@@ -1,0 +1,26 @@
+## Users
+
+| qualifier(default): | id | userName | email | hashedPassword |
+|-:|:-:|:-:|:-:|:-:|
+|datatype:|serial|varChar(30)|varChar(255)|binary string|
+|PK/FK(def: N/A):|PK||||
+|unique(def: false):|true|true|true||
+|null?(def: false):|||||
+***
+
+## Posts
+
+| qualifier(default): | id | userId | body | hearts | reblogs | isReply | replyTo | isReblog  | reblogOf |
+|-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| datatype: | serial | int | text | int | int | bool | int | bool | int |
+| PK/FK(def: N/A): |PK | FK: Users(id) |  |  |  |  | FK: Posts(id) |  | FK: Posts(id) |
+| unique(def: false): | true |  |  |  |  |  |  |  |  |
+|null?(def: false):|||||||true||true
+***
+
+## Hearts
+| qualifier(default): | id | userId | postId |
+|-:|:-:|:-:|:-:|
+|datatype:|serial|int|int|
+|PK/FK(def: N/A):|PK|FK: Users(id)|FK: Posts(id)|
+***
