@@ -8,6 +8,7 @@
   - Replies
   - Tags
 - User interactivity
+  - Follow users' posts/"reblogs"
   - "Like"/"Heart" posts
   - Dislike?
   - "Reblog" posts to one's own followers/profile
