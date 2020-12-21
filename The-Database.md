@@ -25,3 +25,11 @@
 |PK/FK(def: N/A):|PK|FK: Users(id)|FK: Posts(id)|
 |null?(def: false):||||
 ***
+
+## Follows
+| qualifier(default): | id | follower | follwing |
+|-:|:-:|:-:|:-:|
+|datatype:|serial|int|int|
+|PK/FK(def: N/A):|PK|FK: Users(id)|FK: Users(id)|
+|null?(def: false):||||
+***
