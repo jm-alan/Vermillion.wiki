@@ -33,3 +33,13 @@
 |PK/FK(def: N/A):|PK|FK: Users(id)|FK: Users(id)|
 |null?(def: false):||||
 ***
+
+## Tags
+| qualifier(default): | id | tag | postId |
+|-:|:-:|:-:|:-:|
+|datatype:|serial|int|int|
+|PK/FK(def: N/A):|PK|FK: Users(id)|FK: Users(id)|
+|null?(def: false):||||
+***
+
+![Schema](https://i.imgur.com/eRhB72x.png)
