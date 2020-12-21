@@ -12,6 +12,8 @@
   - Dislike?
   - "Reblog" posts to one's own followers/profile
   - User page containing all posts created and reblogged by that user
+  - Direct messaging?
+  - Ask users questions?
 - Home feed
   - Only show posts from followed users
   - Endless scroll rather than paginated?
